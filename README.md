@@ -100,6 +100,7 @@ Uso local: abra `index.html` em qualquer navegador moderno. Como os dados usam `
 oad-telessaude-escola/
 ├── index.html
 ├── README.md
+├── CITATION.cff
 ├── LICENSE
 ├── css/style.css
 ├── js/app.js
@@ -126,6 +127,7 @@ oad-telessaude-escola/
 - **Documentação OAD**: Projeto colaborativo disponibilizado na Wiki integrada.
 
 ## Como citar:
+
 
 [![DOI](https://zenodo.org/badge/github/1357572756.svg)](https://doi.org/10.5281/zenodo.25734247)
 
