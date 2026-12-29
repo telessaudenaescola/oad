@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "OAD Telessaúde na Escola — Estilo de Vida Saudável"
+message: "Se você utilizar este Objeto de Aprendizagem Digital em suas pesquisas ou aulas, por favor cite-o utilizando os metadados abaixo."
+type: software
+authors:
+  - family-names: "Santana Simplício"
+    given-names: "Lanna Gabrielly"
+  - family-names: "de Almeida Zambiazi"
+    given-names: "Camila Beatriz"
+  - family-names: "Teixeira Soares"
+    given-names: "Leandro Daniel"
+  - family-names: "Silva Rodrigues"
+    given-names: "Thais"
+    orcid: "https://orcid.org/0009-0008-4266-3538"
+    lattes: "http://lattes.cnpq.br/8581015130355377"
+    affiliation: "Universidade Federal de Rondonópolis (UFR)"
+  - family-names: "Araújo Balcaçar"
+    given-names: "Pâmella"
+    orcid: "https://orcid.org/0000-0002-1542-8566"
+    lattes: "http://lattes.cnpq.br/1206643836491711"
+    affiliation: "Secretaria de Estado de Educação de Mato Grosso (SEDUC-MT)"
+version: 1.0.0
+date-released: 2026-12-29
+doi: "10.5281/zenodo.25734248"
+url: "https://telessaudenaescola.github.io/oad/"
+repository-code: "https://github.com/telessaudenaescola/oad"
+abstract: "Recurso educacional digital gamificado voltado a estudantes do Ensino Médio, integrando Biologia, Química, Educação Física e Tecnologias Digitais. Na narrativa, o aluno atua como Agente de Saúde Digital para combater o esgotamento por meio do letramento científico, abordando telessaúde, nutrição (TBCA e Guia Alimentar), sono, saúde mental e atividade física."
+keywords:
+  - "Objeto de Aprendizagem Digital"
+  - "Telessaúde"
+  - "Ensino Médio"
+  - "Gamificação"
+  - "Letramento Científico"
+  - "Educação em Saúde"
+  - "TDIC"
+license:
+  - MIT
+  - CC-BY-4.0
