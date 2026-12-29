@@ -124,6 +124,12 @@ oad-telessaude-escola/
 - **Base Científica**: Tabela Brasileira de Composição de Alimentos (TBCA - USP/FoRC) e Guia Alimentar para a População Brasileira.
 - **Documentação OAD**: Projeto colaborativo disponibilizado na Wiki integrada.
 
+## Como citar:
+
+[![DOI](https://zenodo.org/badge/github/1357572756.svg)](https://doi.org/10.5281/zenodo.25734247)
+
+> Pâmella Araújo Balcaçar. *et. al.* **Telessaudenaescola/oad: 🏥 OAD Telessaúde Na Escola — Estilo De Vida Saudável.** Version v1.0.0, Zenodo, 29 Dec. 2026, https://doi.org/10.5281/zenodo.25734248.
+
 ## 📜 Licença
 
 **MIT** — Recurso Educacional Aberto (REA) livre para uso em qualquer escola, preservando o modelo e segurança de dados do estudante. Veja [LICENSE](LICENSE).
