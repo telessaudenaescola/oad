@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Pronto-brightgreen)](#-como-publicar-no-github-pages)
 [![Metodologias](https://img.shields.io/badge/Metodologias-ABP%20%2B%20Gamifica%C3%A7%C3%A3o%20%2B%20Storytelling-blueviolet)](#-metodologias-ativas)
+[![DOI](https://zenodo.org/badge/github/1357572756.svg)](https://doi.org/10.5281/zenodo.25734247)
 
 > **Objeto de Aprendizagem Digital (OAD) interativo e gamificado**: nutrição humana, classificação de alimentos (TBCA/Guia Alimentar), regulação do sono, saúde mental, exercício físico e introdução à Telessaúde — com **6 cientistas brasileiras** como mentoras, dinâmica de **Agência Telessaúde** e **simuladores de hábitos de vida**. 
 
@@ -128,7 +129,7 @@ oad-telessaude-escola/
 
 [![DOI](https://zenodo.org/badge/github/1357572756.svg)](https://doi.org/10.5281/zenodo.25734247)
 
-> Pâmella Araújo Balcaçar. *et. al.* **Telessaudenaescola/oad: 🏥 OAD Telessaúde Na Escola — Estilo De Vida Saudável.** Version v1.0.0, Zenodo, 29 Dec. 2026, https://doi.org/10.5281/zenodo.25734248.
+> Simplício, L. G. S., Zambiazi, C. B. de A., Soares, L. D. T., Rodrigues, T. S., & Balcaçar, P. A. (2026). telessaudenaescola/oad: 🏥 **OAD Telessaúde na Escola — Estilo de Vida Saudável** (Version v1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25734248](https://doi.org/10.5281/zenodo.25734248)
 
 ## 📜 Licença
 
